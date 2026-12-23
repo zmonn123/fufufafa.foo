@@ -1,0 +1,4 @@
+# Optional dependencies for SELECTOR_MODE=local (multilingual dense embeddings).
+# Not required for SELECTOR_MODE=random or SELECTOR_MODE=bm25.
+fastembed>=0.6.0
+numpy>=1.26.0
